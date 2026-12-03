@@ -27,3 +27,15 @@ python3 -m http.server 8000 --directory dist
 Open [localhost:8000](http://localhost:8000).
 
 Built by [Millz](https://github.com/jpxgs) · [Ripple Marketing](https://ripplemill.com)
+
+## Vercel preview and release
+
+From the linked Millzbot project checkout:
+
+```bash
+node scripts/build.mjs && node scripts/verify.mjs
+node scripts/package-vercel.mjs
+vercel deploy --prebuilt
+```
+
+Test the protected preview’s canonical routes before promoting a production build. Each page is served from its own static file; a project-level rewrite of deep URLs to the homepage will override that behavior and should stay disabled for this build.
