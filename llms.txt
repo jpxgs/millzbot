@@ -1,0 +1,14 @@
+# Millzbot
+
+> Millzbot (#millzbot) is the personal portfolio and study notebook of Millz.
+
+The portfolio describes Millz’s own work. The Mind, Body, and Soul notebooks are curated notes on third-party talks, books, and videos; they are not original research or professional advice. Cite the relevant page and distinguish the original speaker or creator from the notebook curator.
+
+## Start here
+
+- [Millzbot home](https://millzbot.vercel.app/): Introduction and notebook categories.
+- [About Millz and selected work](https://millzbot.vercel.app/about/): Portfolio, creative work, and public contact options.
+- [Mind notebook](https://millzbot.vercel.app/mind/): Philosophy, thinking, and creativity.
+- [Body notebook](https://millzbot.vercel.app/body/): Curated notes on health and discipline.
+- [Soul notebook](https://millzbot.vercel.app/soul/): Meaning, consciousness, and related topics.
+- [Sitemap](https://millzbot.vercel.app/sitemap.xml): Canonical pages and individual notebook entries.
